@@ -1,0 +1,90 @@
+[
+  {
+    "file": "7b7d63055c795923.woff2",
+    "bytes": 21304,
+    "mapped": 320,
+    "selected": 1,
+    "sha256": "7c2f1363e4035a30fdf33d98b1cd2b271c412a067a7f6840cb1eee1d5a009601",
+    "source": "https://fontsapi.zeoseven.com/636/main/7b7d63055c795923.woff2"
+  },
+  {
+    "file": "b28393224a028488.woff2",
+    "bytes": 59000,
+    "mapped": 1163,
+    "selected": 3,
+    "sha256": "d292612b10035d2f9fab1ab0f36165842be45f2f8a628f2728c56c1ad8e09450",
+    "source": "https://fontsapi.zeoseven.com/636/main/b28393224a028488.woff2"
+  },
+  {
+    "file": "3305024b2f9c4638.woff2",
+    "bytes": 59720,
+    "mapped": 1095,
+    "selected": 13,
+    "sha256": "69cfe687e29fca71e23381de22ba8c247a03af149eca74121dedb88f24b09983",
+    "source": "https://fontsapi.zeoseven.com/636/main/3305024b2f9c4638.woff2"
+  },
+  {
+    "file": "cabc78bb9f6fb7bd.woff2",
+    "bytes": 58636,
+    "mapped": 1016,
+    "selected": 39,
+    "sha256": "710a208efb51181552d5597fc6c3511d4ffa17909c86f0b27a94f961bbf31e4f",
+    "source": "https://fontsapi.zeoseven.com/636/main/cabc78bb9f6fb7bd.woff2"
+  },
+  {
+    "file": "539519aaff0b8c93.woff2",
+    "bytes": 52988,
+    "mapped": 924,
+    "selected": 119,
+    "sha256": "54b4f9b14461fcd5ce80ce956423362036a994270273c480c52711a9593f3800",
+    "source": "https://fontsapi.zeoseven.com/636/main/539519aaff0b8c93.woff2"
+  },
+  {
+    "file": "8c0996528e863c0a.woff2",
+    "bytes": 44148,
+    "mapped": 807,
+    "selected": 253,
+    "sha256": "ee56f51bbc6e848ff255de83b285c7cfa07b053e5103a94f50a069f99d7ae999",
+    "source": "https://fontsapi.zeoseven.com/636/main/8c0996528e863c0a.woff2"
+  },
+  {
+    "file": "2d4337e2144ae9a4.woff2",
+    "bytes": 32820,
+    "mapped": 640,
+    "selected": 419,
+    "sha256": "e71fd3a86501f195fa28ae2f92e1f9045c54ff8f4ae197e94e22fe44535790c8",
+    "source": "https://fontsapi.zeoseven.com/636/main/2d4337e2144ae9a4.woff2"
+  },
+  {
+    "file": "eab82d0dd161774c.woff2",
+    "bytes": 3400,
+    "mapped": 55,
+    "selected": 12,
+    "sha256": "60c3eac084edf240ad6af08b1b1b7dcae818cbaba598243e52d62841194bbdbb",
+    "source": "https://fontsapi.zeoseven.com/636/main/eab82d0dd161774c.woff2"
+  },
+  {
+    "file": "c4f84f58b4fb21c0.woff2",
+    "bytes": 5448,
+    "mapped": 239,
+    "selected": 6,
+    "sha256": "1c5dfaaa7558aebd5f90b05d6c919efe6e282a48b5df3f0306df196e252ecc25",
+    "source": "https://fontsapi.zeoseven.com/636/main/c4f84f58b4fb21c0.woff2"
+  },
+  {
+    "file": "78645f244490d66c.woff2",
+    "bytes": 2884,
+    "mapped": 96,
+    "selected": 1,
+    "sha256": "f3b5e4194693bd33357aac97defc965442ac442cb8b4cbaece23decb9fbcd9db",
+    "source": "https://fontsapi.zeoseven.com/636/main/78645f244490d66c.woff2"
+  },
+  {
+    "file": "ab2eefc590ad7b38.woff2",
+    "bytes": 8244,
+    "mapped": 123,
+    "selected": 95,
+    "sha256": "e84eaef6ac930ff0de4b72b5d227a4375e34361b57214f028fcbf599709f43b4",
+    "source": "https://fontsapi.zeoseven.com/636/main/ab2eefc590ad7b38.woff2"
+  }
+]
